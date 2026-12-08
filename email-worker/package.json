@@ -6,16 +6,16 @@
 	"type": "module",
 	"main": "src/index.js",
 	"dependencies": {
-		"@sentry/cloudflare": "^11.0.0",
+		"@sentry/cloudflare": "^11.20.0",
 		"axios": "^1.18.0",
 		"axios-retry": "^4.5.0"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
-		"@stylistic/eslint-plugin": "^5.9.0",
-		"eslint": "^10.7.0",
+		"@stylistic/eslint-plugin": "^6.0.1",
+		"eslint": "^10.16.0",
 		"globals": "^17.8.0",
-		"wrangler": "^4.161.0"
+		"wrangler": "^4.169.0"
 	},
 	"scripts": {
 		"lint": "eslint .",
