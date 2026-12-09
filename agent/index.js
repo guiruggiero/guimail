@@ -310,7 +310,7 @@ export const guimail = onRequest(functionConfig, async (request, response) => {
   }
 
   // Create message back, set fields for threading
-  const subjectStr = originalSubject ?? "";
+  const subjectStr = body.subject ?? originalSubject ?? "";
   const subject = subjectStr.trim().toLowerCase().startsWith("re:") ?
     subjectStr : `Re: ${subjectStr}`; // Add "Re:" prefix
   const newReferences = [references, messageID].filter(Boolean).join(" ");
